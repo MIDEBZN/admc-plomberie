@@ -1,0 +1,226 @@
+---
+import Layout from '../layouts/Layout.astro';
+---
+
+<Layout title="Contactez Admc Plomberie à Bruxelles" description="Besoin d'un plombier en urgence ou d'un devis gratuit ? Contactez Admc Plomberie, disponibles 24h/24 et 7j/7 pour toutes vos demandes à Bruxelles.">
+	
+	<div class="page-header">
+		<div class="container text-center">
+			<h1 class="page-title">Contactez-<span class="text-primary">Nous</span></h1>
+			<p class="page-desc">Notre équipe est à votre disposition 24h/24 et 7j/7 pour répondre à toutes vos urgences et demandes de devis.</p>
+		</div>
+	</div>
+
+	<section class="section">
+		<div class="container">
+			<div class="contact-grid">
+				
+				<div class="contact-info">
+					<h2 class="mb-6">Une Urgence ? <br/><span class="text-primary">Appelez-nous !</span></h2>
+					<p class="mb-8" style="font-size: 1.1rem; color: var(--color-text-muted); line-height: 1.6;">
+						Pour toute intervention urgente (fuite d'eau importante, canalisation bouchée, panne de chauffage), privilégiez l'appel téléphonique. Nos techniciens sont prêts à intervenir en moins de 30 minutes.
+					</p>
+					
+					<div class="info-card glass-card">
+						<div class="info-icon">
+							<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+						</div>
+						<div class="info-content">
+							<h3>Téléphone</h3>
+							<p>+32 2 000 00 00</p>
+							<span class="text-primary" style="font-size: 0.9rem; font-weight: 600;">Disponible 24/7</span>
+						</div>
+					</div>
+
+					<div class="info-card glass-card mt-4">
+						<div class="info-icon">
+							<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+						</div>
+						<div class="info-content">
+							<h3>Email</h3>
+							<p>info@admc-plomberie.be</p>
+							<span class="text-muted" style="font-size: 0.9rem;">Réponse sous 24h</span>
+						</div>
+					</div>
+
+					<div class="info-card glass-card mt-4">
+						<div class="info-icon">
+							<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+						</div>
+						<div class="info-content">
+							<h3>Zone d'intervention</h3>
+							<p>Bruxelles et Brabant Wallon</p>
+							<a href="/locations" class="text-primary" style="font-size: 0.9rem; font-weight: 600;">Voir les communes couvertes</a>
+						</div>
+					</div>
+				</div>
+
+				<div class="contact-form-container glass-card">
+					<h3 class="mb-6">Demande de Devis Gratuit</h3>
+					<form class="contact-form" action="#" method="POST" onsubmit="event.preventDefault(); alert('Message envoyé avec succès !');">
+						<div class="form-group">
+							<label for="name">Nom complet</label>
+							<input type="text" id="name" name="name" required placeholder="Votre nom" />
+						</div>
+						<div class="form-group">
+							<label for="phone">Téléphone</label>
+							<input type="tel" id="phone" name="phone" required placeholder="Votre numéro de téléphone" />
+						</div>
+						<div class="form-group">
+							<label for="email">Email</label>
+							<input type="email" id="email" name="email" required placeholder="Votre adresse email" />
+						</div>
+						<div class="form-group">
+							<label for="service">Service concerné</label>
+							<select id="service" name="service" required>
+								<option value="">Sélectionnez un service</option>
+								<option value="depannage">Dépannage Urgent</option>
+								<option value="installation">Installation Sanitaire</option>
+								<option value="debouchage">Débouchage</option>
+								<option value="chauffage">Chauffage</option>
+								<option value="autre">Autre demande</option>
+							</select>
+						</div>
+						<div class="form-group">
+							<label for="message">Message</label>
+							<textarea id="message" name="message" rows="5" required placeholder="Décrivez votre problème ou votre projet..."></textarea>
+						</div>
+						<button type="submit" class="btn btn-primary w-100" style="width: 100%;">Envoyer la demande</button>
+					</form>
+				</div>
+				
+			</div>
+		</div>
+	</section>
+
+</Layout>
+
+<style>
+	.page-header {
+		padding: 10rem 0 5rem;
+		background: linear-gradient(to bottom, rgba(11, 15, 25, 1) 0%, rgba(22, 30, 46, 1) 100%);
+		border-bottom: 1px solid var(--glass-border);
+	}
+
+	.page-title {
+		font-size: 3.5rem;
+		margin-bottom: 1rem;
+	}
+
+	.page-desc {
+		font-size: 1.2rem;
+		color: var(--color-text-muted);
+		max-width: 600px;
+		margin: 0 auto;
+	}
+
+	.contact-grid {
+		display: grid;
+		grid-template-columns: 1fr 1fr;
+		gap: 4rem;
+	}
+
+	.info-card {
+		display: flex;
+		align-items: center;
+		gap: 1.5rem;
+		padding: 2rem;
+		transition: transform 0.3s ease;
+	}
+
+	.info-card:hover {
+		transform: translateX(10px);
+		border-color: var(--color-primary);
+	}
+
+	.info-icon {
+		width: 60px;
+		height: 60px;
+		background: rgba(14, 165, 233, 0.1);
+		color: var(--color-primary);
+		border-radius: 50%;
+		display: flex;
+		align-items: center;
+		justify-content: center;
+		flex-shrink: 0;
+	}
+
+	.info-content h3 {
+		font-size: 1.2rem;
+		margin-bottom: 0.3rem;
+	}
+
+	.info-content p {
+		font-size: 1.1rem;
+		font-weight: 500;
+		color: white;
+		margin-bottom: 0.2rem;
+	}
+
+	.mt-4 { margin-top: 1rem; }
+
+	.contact-form-container {
+		padding: 3rem;
+	}
+
+	.contact-form-container h3 {
+		font-size: 1.8rem;
+		text-align: center;
+	}
+
+	.form-group {
+		margin-bottom: 1.5rem;
+	}
+
+	.form-group label {
+		display: block;
+		margin-bottom: 0.5rem;
+		font-weight: 500;
+		color: var(--color-text);
+	}
+
+	.form-group input,
+	.form-group select,
+	.form-group textarea {
+		width: 100%;
+		padding: 1rem;
+		background: rgba(255, 255, 255, 0.05);
+		border: 1px solid var(--glass-border);
+		border-radius: 8px;
+		color: white;
+		font-family: var(--font-body);
+		font-size: 1rem;
+		transition: all 0.3s ease;
+	}
+
+	.form-group input:focus,
+	.form-group select:focus,
+	.form-group textarea:focus {
+		outline: none;
+		border-color: var(--color-primary);
+		background: rgba(14, 165, 233, 0.05);
+	}
+
+	.form-group select {
+		appearance: none;
+		background-image: url("data:image/svg+xml;charset=US-ASCII,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22292.4%22%20height%3D%22292.4%22%3E%3Cpath%20fill%3D%22%2394a3b8%22%20d%3D%22M287%2069.4a17.6%2017.6%200%200%200-13-5.4H18.4c-5%200-9.3%201.8-12.9%205.4A17.6%2017.6%200%200%200%200%2082.2c0%205%201.8%209.3%205.4%2012.9l128%20127.9c3.6%203.6%207.8%205.4%2012.8%205.4s9.2-1.8%2012.8-5.4L287%2095c3.5-3.5%205.4-7.8%205.4-12.8%200-5-1.9-9.2-5.5-12.8z%22%2F%3E%3C%2Fsvg%3E");
+		background-repeat: no-repeat;
+		background-position: right 1rem top 50%;
+		background-size: 0.65rem auto;
+	}
+
+	.form-group select option {
+		background: var(--color-bg-light);
+		color: white;
+	}
+
+	@media (max-width: 992px) {
+		.contact-grid {
+			grid-template-columns: 1fr;
+		}
+		
+		.contact-form-container {
+			padding: 2rem;
+		}
+	}
+</style>

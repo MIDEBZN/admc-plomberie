@@ -1,0 +1,149 @@
+---
+import Layout from '../layouts/Layout.astro';
+---
+
+<Layout title="À Propos d'Admc Plomberie" description="Découvrez Admc Plomberie, votre partenaire de confiance pour tous vos travaux de plomberie et chauffage à Bruxelles. Une équipe qualifiée à votre service.">
+	
+	<div class="page-header">
+		<div class="container text-center">
+			<h1 class="page-title">À <span class="text-primary">Propos</span></h1>
+			<p class="page-desc">Découvrez l'équipe d'Admc Plomberie, vos experts sanitaires de confiance à Bruxelles.</p>
+		</div>
+	</div>
+
+	<section class="section">
+		<div class="container">
+			<div class="about-grid">
+				<div class="about-image glass-card">
+					<img src="https://images.unsplash.com/photo-1607472586893-edb57cb31328?q=80&w=2070&auto=format&fit=crop" alt="Équipe Admc Plomberie" />
+				</div>
+				<div class="about-content">
+					<h2 class="mb-4">Votre Partenaire de Confiance</h2>
+					<p class="mb-4" style="font-size: 1.1rem; line-height: 1.7; color: var(--color-text-muted);">
+						Fondée avec la volonté d'apporter un service irréprochable aux Bruxellois, <strong>Admc Plomberie</strong> s'est rapidement imposée comme une référence dans le domaine du dépannage et de l'installation sanitaire.
+					</p>
+					<p class="mb-6" style="font-size: 1.1rem; line-height: 1.7; color: var(--color-text-muted);">
+						Notre équipe est composée d'artisans plombiers-chauffagistes qualifiés, passionnés par leur métier et constamment formés aux nouvelles technologies. Nous mettons un point d'honneur à offrir un service rapide, transparent et de haute qualité.
+					</p>
+					
+					<div class="values-grid">
+						<div class="value-item">
+							<div class="value-icon"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg></div>
+							<div>
+								<h3>Fiabilité</h3>
+								<p>Des interventions garanties et durables.</p>
+							</div>
+						</div>
+						<div class="value-item">
+							<div class="value-icon"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg></div>
+							<div>
+								<h3>Réactivité</h3>
+								<p>Sur place en 30 minutes pour les urgences.</p>
+							</div>
+						</div>
+						<div class="value-item">
+							<div class="value-icon"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v20"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg></div>
+							<div>
+								<h3>Transparence</h3>
+								<p>Des devis clairs, sans frais cachés.</p>
+							</div>
+						</div>
+						<div class="value-item">
+							<div class="value-icon"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg></div>
+							<div>
+								<h3>Qualité</h3>
+								<p>Utilisation des meilleurs matériaux du marché.</p>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+	</section>
+
+</Layout>
+
+<style>
+	.page-header {
+		padding: 10rem 0 5rem;
+		background: linear-gradient(to bottom, rgba(11, 15, 25, 1) 0%, rgba(22, 30, 46, 1) 100%);
+		border-bottom: 1px solid var(--glass-border);
+	}
+
+	.page-title {
+		font-size: 3.5rem;
+		margin-bottom: 1rem;
+	}
+
+	.page-desc {
+		font-size: 1.2rem;
+		color: var(--color-text-muted);
+		max-width: 600px;
+		margin: 0 auto;
+	}
+
+	.about-grid {
+		display: grid;
+		grid-template-columns: 1fr 1fr;
+		gap: 4rem;
+		align-items: center;
+	}
+
+	.about-image {
+		overflow: hidden;
+		padding: 1rem;
+	}
+
+	.about-image img {
+		width: 100%;
+		height: 100%;
+		object-fit: cover;
+		border-radius: 12px;
+	}
+
+	.values-grid {
+		display: grid;
+		grid-template-columns: 1fr 1fr;
+		gap: 2rem;
+		margin-top: 2rem;
+	}
+
+	.value-item {
+		display: flex;
+		gap: 1rem;
+		align-items: flex-start;
+	}
+
+	.value-icon {
+		width: 48px;
+		height: 48px;
+		background: rgba(14, 165, 233, 0.1);
+		color: var(--color-primary);
+		border-radius: 12px;
+		display: flex;
+		align-items: center;
+		justify-content: center;
+		flex-shrink: 0;
+	}
+
+	.value-item h3 {
+		font-size: 1.2rem;
+		margin-bottom: 0.5rem;
+	}
+
+	.value-item p {
+		color: var(--color-text-muted);
+		font-size: 0.95rem;
+		line-height: 1.5;
+	}
+
+	@media (max-width: 992px) {
+		.about-grid {
+			grid-template-columns: 1fr;
+		}
+		
+		.values-grid {
+			grid-template-columns: 1fr;
+		}
+	}
+</style>
